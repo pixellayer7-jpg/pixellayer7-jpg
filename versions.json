@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-11-29",
   "repos": [
     {
       "id": "landing",
@@ -20,12 +20,12 @@
       "nameZh": "报价计算器",
       "github": "pixellayer7-jpg/project-estimator",
       "packagePath": "../project-estimator/package.json",
-      "version": "2.7.21",
+      "version": "2.7.22",
       "live": "https://pixellayer7-jpg.github.io/project-estimator/",
       "changelog": "https://pixellayer7-jpg.github.io/project-estimator/?section=changelog",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "CRM inline notes on quotes/leads (API notes field)",
-      "highlightZh": "CRM 行内备注（对接 API notes）"
+      "highlightEn": "CRM live export via API /export (filters applied)",
+      "highlightZh": "CRM 线上导出走 API /export（带筛选）"
     },
     {
       "id": "api",
@@ -33,12 +33,12 @@
       "nameZh": "报价 API",
       "github": "pixellayer7-jpg/estimator-api",
       "packagePath": "../estimator-api/package.json",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "live": "https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/openapi.json",
       "changelog": "https://github.com/pixellayer7-jpg/estimator-api/blob/main/CHANGELOG.md",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "Notes field on quotes/leads + PATCH notes/status",
-      "highlightZh": "报价/线索 notes 字段 + PATCH 备注/状态"
+      "highlightEn": "Server CSV/JSON export for quotes and leads (Bearer list)",
+      "highlightZh": "报价/线索服务端 CSV/JSON 导出（Bearer list）"
     },
     {
       "id": "rongen",
