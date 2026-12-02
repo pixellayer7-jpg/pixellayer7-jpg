@@ -1,0 +1,46 @@
+# Optional: refresh Live GitHub snapshot on the profile hub README repo.
+# Uses the public API (GITHUB_TOKEN from Actions for rate limits) and commits
+# versions.json + VERSION-DASHBOARD.md when the snapshot changes.
+name: Sync live version dashboard
+
+on:
+  schedule:
+    # Mondays 15:00 UTC
+    - cron: '0 15 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-live-dashboard
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch live CI + remote package versions
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/sync-version-dashboard.mjs --github
+
+      - name: Commit snapshot if changed
+        run: |
+          if git diff --quiet -- versions.json VERSION-DASHBOARD.md HUB-INDEX.md CAREER-DESCRIPTIONS.md INTERVIEW-DEMO.md; then
+            echo "No dashboard changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add versions.json VERSION-DASHBOARD.md HUB-INDEX.md CAREER-DESCRIPTIONS.md INTERVIEW-DEMO.md
+          git commit -m "chore: refresh live GitHub version snapshot"
+          git push

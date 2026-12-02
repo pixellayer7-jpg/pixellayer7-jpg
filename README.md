@@ -14,7 +14,7 @@
 
 📋 **Interview one-pager:** [INTERVIEW-DEMO.md](./INTERVIEW-DEMO.md) (frontend 5 min + API `demo:curl` 5 min) · [Static OpenAPI](https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/openapi.json)
 
-📊 **Version & CI dashboard:** [VERSION-DASHBOARD.md](./VERSION-DASHBOARD.md) — four repos, pinned versions, CI badges, changelogs (`versions.json` + sync script)
+📊 **Version & CI dashboard:** [VERSION-DASHBOARD.md](./VERSION-DASHBOARD.md) — four repos, pinned versions, CI badges, changelogs + optional **live GitHub snapshot** (`versions.json` · `node scripts/sync-version-dashboard.mjs [--github]`)
 
 ---
 

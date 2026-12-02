@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-02",
   "repos": [
     {
       "id": "landing",
@@ -12,7 +12,16 @@
       "changelog": "https://pixellayer7-jpg.github.io/1/?section=changelog",
       "ciWorkflow": "ci.yml",
       "highlightEn": "Live stats figures covered; interview ?section=walkthrough",
-      "highlightZh": "数据一览补齐测试；面试 ?section=walkthrough"
+      "highlightZh": "数据一览补齐测试；面试 ?section=walkthrough",
+      "liveGithub": {
+        "remoteVersion": "2.1.27",
+        "ciConclusion": "success",
+        "ciStatus": "completed",
+        "ciAt": "2026-10-26T01:58:01Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/1/actions/runs/40256756159",
+        "ciSha": "70ac3db",
+        "ciEvent": "push"
+      }
     },
     {
       "id": "calculator",
@@ -25,7 +34,16 @@
       "changelog": "https://pixellayer7-jpg.github.io/project-estimator/?section=changelog",
       "ciWorkflow": "ci.yml",
       "highlightEn": "CRM live export via API /export (filters applied)",
-      "highlightZh": "CRM 线上导出走 API /export（带筛选）"
+      "highlightZh": "CRM 线上导出走 API /export（带筛选）",
+      "liveGithub": {
+        "remoteVersion": "2.7.22",
+        "ciConclusion": "failure",
+        "ciStatus": "completed",
+        "ciAt": "2026-11-29T04:43:34Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/project-estimator/actions/runs/46226050911",
+        "ciSha": "c64e217",
+        "ciEvent": "push"
+      }
     },
     {
       "id": "api",
@@ -38,7 +56,16 @@
       "changelog": "https://github.com/pixellayer7-jpg/estimator-api/blob/main/CHANGELOG.md",
       "ciWorkflow": "ci.yml",
       "highlightEn": "Server CSV/JSON export for quotes and leads (Bearer list)",
-      "highlightZh": "报价/线索服务端 CSV/JSON 导出（Bearer list）"
+      "highlightZh": "报价/线索服务端 CSV/JSON 导出（Bearer list）",
+      "liveGithub": {
+        "remoteVersion": "2.7.0",
+        "ciConclusion": "success",
+        "ciStatus": "completed",
+        "ciAt": "2026-11-29T04:43:33Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/estimator-api/actions/runs/46226049454",
+        "ciSha": "9b00542",
+        "ciEvent": "push"
+      }
     },
     {
       "id": "rongen",
@@ -51,7 +78,17 @@
       "changelog": "https://github.com/pixellayer7-jpg/rongen-church",
       "ciWorkflow": "ci.yml",
       "highlightEn": "Bilingual WP theme + Pages preview (zh/en), print, og:image",
-      "highlightZh": "双语 WP 主题 + Pages 预览（中/英）、打印、og:image"
+      "highlightZh": "双语 WP 主题 + Pages 预览（中/英）、打印、og:image",
+      "liveGithub": {
+        "remoteVersion": "1.2.5",
+        "ciConclusion": "success",
+        "ciStatus": "completed",
+        "ciAt": "2026-10-12T13:29:59Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/rongen-church/actions/runs/38256095922",
+        "ciSha": "a6a9980",
+        "ciEvent": "push"
+      }
     }
-  ]
+  ],
+  "liveFetchedAt": "2026-12-02 20:51:53"
 }

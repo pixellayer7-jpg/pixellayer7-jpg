@@ -3,7 +3,7 @@
 **Goal:** In ~10 minutes, show end-to-end ownership — bilingual product UI **and** a small Fastify API — with zero paid services.
 
 **Versions:** Landing **v2.1.27** · Calculator **v2.7.22** · API **v2.7.0** · Rongen **v1.2.5**
-**Fleet:** [VERSION-DASHBOARD.md](./VERSION-DASHBOARD.md)
+**Fleet:** [VERSION-DASHBOARD.md](./VERSION-DASHBOARD.md) (pinned versions + optional live GitHub CI snapshot via `--github`)
 
 ---
 

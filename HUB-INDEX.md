@@ -7,7 +7,7 @@ Central index for **PixelLayer L.L.C** public engineering work.
 <!-- FLEET:START -->
 ## Version & CI fleet
 
-One-page dashboard: **[VERSION-DASHBOARD.md](./VERSION-DASHBOARD.md)** (`versions.json` + `npm`-free sync script).
+One-page dashboard: **[VERSION-DASHBOARD.md](./VERSION-DASHBOARD.md)** (`versions.json` + `npm`-free sync script; optional `--github` live pins).
 
 | Product | Version | CI | Live / docs | Changelog | Latest |
 | ------- | ------- | -- | ----------- | --------- | ------ |
