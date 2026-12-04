@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "repos": [
     {
       "id": "landing",
@@ -29,19 +29,19 @@
       "nameZh": "报价计算器",
       "github": "pixellayer7-jpg/project-estimator",
       "packagePath": "../project-estimator/package.json",
-      "version": "2.7.22",
+      "version": "2.7.23",
       "live": "https://pixellayer7-jpg.github.io/project-estimator/",
       "changelog": "https://pixellayer7-jpg.github.io/project-estimator/?section=changelog",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "CRM live export via API /export (filters applied)",
-      "highlightZh": "CRM 线上导出走 API /export（带筛选）",
+      "highlightEn": "CRM audit log tab (GET /audit, admin token)",
+      "highlightZh": "CRM 审计日志页（GET /audit，管理员令牌）",
       "liveGithub": {
-        "remoteVersion": "2.7.22",
-        "ciConclusion": "failure",
-        "ciStatus": "completed",
-        "ciAt": "2026-11-29T04:43:34Z",
-        "ciUrl": "https://github.com/pixellayer7-jpg/project-estimator/actions/runs/46226050911",
-        "ciSha": "c64e217",
+        "remoteVersion": "2.7.23",
+        "ciConclusion": "in_progress",
+        "ciStatus": "in_progress",
+        "ciAt": "2026-12-04T05:00:29Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/project-estimator/actions/runs/47270651103",
+        "ciSha": "5dce217",
         "ciEvent": "push"
       }
     },
@@ -90,5 +90,5 @@
       }
     }
   ],
-  "liveFetchedAt": "2026-12-02 20:51:53"
+  "liveFetchedAt": "2026-12-04 05:01:06"
 }
