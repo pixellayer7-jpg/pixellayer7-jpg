@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "repos": [
     {
       "id": "landing",
@@ -29,19 +29,19 @@
       "nameZh": "报价计算器",
       "github": "pixellayer7-jpg/project-estimator",
       "packagePath": "../project-estimator/package.json",
-      "version": "2.7.23",
+      "version": "2.7.24",
       "live": "https://pixellayer7-jpg.github.io/project-estimator/",
       "changelog": "https://pixellayer7-jpg.github.io/project-estimator/?section=changelog",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "CRM audit log tab (GET /audit, admin token)",
-      "highlightZh": "CRM 审计日志页（GET /audit，管理员令牌）",
+      "highlightEn": "CRM stats day/week created charts (API series)",
+      "highlightZh": "CRM 统计按日/周创建趋势图（API series）",
       "liveGithub": {
-        "remoteVersion": "2.7.23",
-        "ciConclusion": "in_progress",
-        "ciStatus": "in_progress",
-        "ciAt": "2026-12-04T05:00:29Z",
-        "ciUrl": "https://github.com/pixellayer7-jpg/project-estimator/actions/runs/47270651103",
-        "ciSha": "5dce217",
+        "remoteVersion": "2.7.24",
+        "ciConclusion": "success",
+        "ciStatus": "completed",
+        "ciAt": "2026-12-04T05:01:07Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/project-estimator/actions/runs/47270734814",
+        "ciSha": "8052403",
         "ciEvent": "push"
       }
     },
@@ -51,19 +51,19 @@
       "nameZh": "报价 API",
       "github": "pixellayer7-jpg/estimator-api",
       "packagePath": "../estimator-api/package.json",
-      "version": "2.7.0",
+      "version": "2.8.0",
       "live": "https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/openapi.json",
       "changelog": "https://github.com/pixellayer7-jpg/estimator-api/blob/main/CHANGELOG.md",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "Server CSV/JSON export for quotes and leads (Bearer list)",
-      "highlightZh": "报价/线索服务端 CSV/JSON 导出（Bearer list）",
+      "highlightEn": "Stats series: day/week created-at buckets for charts",
+      "highlightZh": "Stats series：按日/周创建量桶，供 CRM 图表",
       "liveGithub": {
-        "remoteVersion": "2.7.0",
-        "ciConclusion": "success",
-        "ciStatus": "completed",
-        "ciAt": "2026-11-29T04:43:33Z",
-        "ciUrl": "https://github.com/pixellayer7-jpg/estimator-api/actions/runs/46226049454",
-        "ciSha": "9b00542",
+        "remoteVersion": "2.8.0",
+        "ciConclusion": "queued",
+        "ciStatus": "queued",
+        "ciAt": "2026-12-06T01:23:15Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/estimator-api/actions/runs/47592818544",
+        "ciSha": "7e680bb",
         "ciEvent": "push"
       }
     },
@@ -90,5 +90,5 @@
       }
     }
   ],
-  "liveFetchedAt": "2026-12-04 05:01:06"
+  "liveFetchedAt": "2026-12-06 01:23:16"
 }
