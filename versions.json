@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "repos": [
     {
       "id": "landing",
@@ -29,19 +29,19 @@
       "nameZh": "报价计算器",
       "github": "pixellayer7-jpg/project-estimator",
       "packagePath": "../project-estimator/package.json",
-      "version": "2.7.24",
+      "version": "2.7.25",
       "live": "https://pixellayer7-jpg.github.io/project-estimator/",
       "changelog": "https://pixellayer7-jpg.github.io/project-estimator/?section=changelog",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "CRM stats day/week created charts (API series)",
-      "highlightZh": "CRM 统计按日/周创建趋势图（API series）",
+      "highlightEn": "CRM readonly role UI via GET /api/v1/me",
+      "highlightZh": "CRM 只读角色 UI（对接 GET /api/v1/me）",
       "liveGithub": {
-        "remoteVersion": "2.7.24",
-        "ciConclusion": "success",
+        "remoteVersion": "2.7.25",
+        "ciConclusion": "failure",
         "ciStatus": "completed",
-        "ciAt": "2026-12-04T05:01:07Z",
-        "ciUrl": "https://github.com/pixellayer7-jpg/project-estimator/actions/runs/47270734814",
-        "ciSha": "8052403",
+        "ciAt": "2026-12-06T01:23:15Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/project-estimator/actions/runs/47592818862",
+        "ciSha": "35d2d80",
         "ciEvent": "push"
       }
     },
@@ -59,8 +59,8 @@
       "highlightZh": "Stats series：按日/周创建量桶，供 CRM 图表",
       "liveGithub": {
         "remoteVersion": "2.8.0",
-        "ciConclusion": "queued",
-        "ciStatus": "queued",
+        "ciConclusion": "success",
+        "ciStatus": "completed",
         "ciAt": "2026-12-06T01:23:15Z",
         "ciUrl": "https://github.com/pixellayer7-jpg/estimator-api/actions/runs/47592818544",
         "ciSha": "7e680bb",
@@ -90,5 +90,5 @@
       }
     }
   ],
-  "liveFetchedAt": "2026-12-06 01:23:16"
+  "liveFetchedAt": "2026-12-07 14:35:00"
 }
