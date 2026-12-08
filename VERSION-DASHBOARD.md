@@ -4,7 +4,7 @@
 > 招聘 / 面试一页看清：四个公开仓库的版本、CI 与更新说明。
 
 **Source of truth:** [`versions.json`](./versions.json) · refresh: `node scripts/sync-version-dashboard.mjs` · live pins: `--github`  
-**Last synced:** 2026-12-07
+**Last synced:** 2026-12-08
 
 ## Fleet status
 
@@ -31,11 +31,11 @@ Pinned versions vs what GitHub reports for each default-branch `package.json`, p
 | Product | Pinned | GitHub `package.json` | Latest CI on `main` |
 | ------- | ------ | --------------------- | ------------------- |
 | [Landing](https://github.com/pixellayer7-jpg/1) | **v2.1.27** | v2.1.27 ✓ | [**pass**](https://github.com/pixellayer7-jpg/1/actions/runs/40256756159) 2026-10-26 `70ac3db` |
-| [Calculator](https://github.com/pixellayer7-jpg/project-estimator) | **v2.7.25** | v2.7.25 ✓ | [**fail**](https://github.com/pixellayer7-jpg/project-estimator/actions/runs/47592818862) 2026-12-06 `35d2d80` |
+| [Calculator](https://github.com/pixellayer7-jpg/project-estimator) | **v2.7.25** | v2.7.25 ✓ | [**pass**](https://github.com/pixellayer7-jpg/project-estimator/actions/runs/47843615781) 2026-12-07 `df17e44` |
 | [Quote API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.8.0** | v2.8.0 ✓ | [**pass**](https://github.com/pixellayer7-jpg/estimator-api/actions/runs/47592818544) 2026-12-06 `7e680bb` |
 | [Rongen Church](https://github.com/pixellayer7-jpg/rongen-church) | **v1.2.5** | v1.2.5 ✓ | [**pass**](https://github.com/pixellayer7-jpg/rongen-church/actions/runs/38256095922) 2026-10-12 `a6a9980` |
 
-_Snapshot fetched:_ 2026-12-07 14:35:00 UTC (public GitHub API; optional `GITHUB_TOKEN`). Refresh: `node scripts/sync-version-dashboard.mjs --github`.
+_Snapshot fetched:_ 2026-12-08 03:59:21 UTC (public GitHub API; optional `GITHUB_TOKEN`). Refresh: `node scripts/sync-version-dashboard.mjs --github`.
 
 ## 实时 GitHub 快照
 
@@ -44,11 +44,11 @@ _Snapshot fetched:_ 2026-12-07 14:35:00 UTC (public GitHub API; optional `GITHUB
 | 产品 | 钉选版本 | GitHub `package.json` | `main` 最近 CI |
 | ---- | -------- | --------------------- | -------------- |
 | [营销主站](https://github.com/pixellayer7-jpg/1) | **v2.1.27** | v2.1.27 ✓ | [**pass**](https://github.com/pixellayer7-jpg/1/actions/runs/40256756159) 2026-10-26 `70ac3db` |
-| [报价计算器](https://github.com/pixellayer7-jpg/project-estimator) | **v2.7.25** | v2.7.25 ✓ | [**fail**](https://github.com/pixellayer7-jpg/project-estimator/actions/runs/47592818862) 2026-12-06 `35d2d80` |
+| [报价计算器](https://github.com/pixellayer7-jpg/project-estimator) | **v2.7.25** | v2.7.25 ✓ | [**pass**](https://github.com/pixellayer7-jpg/project-estimator/actions/runs/47843615781) 2026-12-07 `df17e44` |
 | [报价 API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.8.0** | v2.8.0 ✓ | [**pass**](https://github.com/pixellayer7-jpg/estimator-api/actions/runs/47592818544) 2026-12-06 `7e680bb` |
 | [荣恩堂](https://github.com/pixellayer7-jpg/rongen-church) | **v1.2.5** | v1.2.5 ✓ | [**pass**](https://github.com/pixellayer7-jpg/rongen-church/actions/runs/38256095922) 2026-10-12 `a6a9980` |
 
-_快照时间：_ 2026-12-07 14:35:00 UTC（公开 GitHub API；可选 `GITHUB_TOKEN`）。刷新：`node scripts/sync-version-dashboard.mjs --github`。
+_快照时间：_ 2026-12-08 03:59:21 UTC（公开 GitHub API；可选 `GITHUB_TOKEN`）。刷新：`node scripts/sync-version-dashboard.mjs --github`。
 
 ## How this stays current
 

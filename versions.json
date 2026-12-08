@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "repos": [
     {
       "id": "landing",
@@ -37,11 +37,11 @@
       "highlightZh": "CRM 只读角色 UI（对接 GET /api/v1/me）",
       "liveGithub": {
         "remoteVersion": "2.7.25",
-        "ciConclusion": "failure",
+        "ciConclusion": "success",
         "ciStatus": "completed",
-        "ciAt": "2026-12-06T01:23:15Z",
-        "ciUrl": "https://github.com/pixellayer7-jpg/project-estimator/actions/runs/47592818862",
-        "ciSha": "35d2d80",
+        "ciAt": "2026-12-07T14:34:59Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/project-estimator/actions/runs/47843615781",
+        "ciSha": "df17e44",
         "ciEvent": "push"
       }
     },
@@ -90,5 +90,5 @@
       }
     }
   ],
-  "liveFetchedAt": "2026-12-07 14:35:00"
+  "liveFetchedAt": "2026-12-08 03:59:21"
 }
