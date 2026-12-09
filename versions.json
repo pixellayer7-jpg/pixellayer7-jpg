@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "repos": [
     {
       "id": "landing",
@@ -29,14 +29,14 @@
       "nameZh": "报价计算器",
       "github": "pixellayer7-jpg/project-estimator",
       "packagePath": "../project-estimator/package.json",
-      "version": "2.7.25",
+      "version": "2.7.26",
       "live": "https://pixellayer7-jpg.github.io/project-estimator/",
       "changelog": "https://pixellayer7-jpg.github.io/project-estimator/?section=changelog",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "CRM readonly role UI via GET /api/v1/me",
-      "highlightZh": "CRM 只读角色 UI（对接 GET /api/v1/me）",
+      "highlightEn": "CRM empty/error Retry + clearer live copy",
+      "highlightZh": "CRM 空态/错误重试与线上文案",
       "liveGithub": {
-        "remoteVersion": "2.7.25",
+        "remoteVersion": "2.7.26",
         "ciConclusion": "success",
         "ciStatus": "completed",
         "ciAt": "2026-12-07T14:34:59Z",
@@ -59,11 +59,11 @@
       "highlightZh": "Stats series：按日/周创建量桶，供 CRM 图表",
       "liveGithub": {
         "remoteVersion": "2.8.0",
-        "ciConclusion": "success",
-        "ciStatus": "completed",
-        "ciAt": "2026-12-06T01:23:15Z",
-        "ciUrl": "https://github.com/pixellayer7-jpg/estimator-api/actions/runs/47592818544",
-        "ciSha": "7e680bb",
+        "ciConclusion": "in_progress",
+        "ciStatus": "in_progress",
+        "ciAt": "2026-12-09T19:41:25Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/estimator-api/actions/runs/48388859974",
+        "ciSha": "7dbbd69",
         "ciEvent": "push"
       }
     },
@@ -90,5 +90,5 @@
       }
     }
   ],
-  "liveFetchedAt": "2026-12-08 03:59:21"
+  "liveFetchedAt": "2026-12-09 19:41:41"
 }

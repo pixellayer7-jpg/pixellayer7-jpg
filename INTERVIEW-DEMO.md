@@ -2,7 +2,7 @@
 
 **Goal:** In ~10 minutes, show end-to-end ownership — bilingual product UI **and** a small Fastify API — with zero paid services.
 
-**Versions:** Landing **v2.1.27** · Calculator **v2.7.25** · API **v2.8.0** · Rongen **v1.2.5**
+**Versions:** Landing **v2.1.27** · Calculator **v2.7.26** · API **v2.8.0** · Rongen **v1.2.5**
 **Fleet:** [VERSION-DASHBOARD.md](./VERSION-DASHBOARD.md) (pinned versions + optional live GitHub CI snapshot via `--github`)
 
 ---
@@ -52,7 +52,7 @@ Script covers: health → create quote (public `GET` by UUID) → Bearer list/PA
 Full notes: [estimator-api/docs/CURL-WALKTHROUGH.md](https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/CURL-WALKTHROUGH.md)  
 Static OpenAPI (no server): [docs/openapi.json](https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/openapi.json)
 
-**Talking points:** public share link vs Bearer CRM · JSON Schema validation · SQLite default / Postgres via `DATABASE_URL` · Bearer `GET /api/v1/backup` (SQLite) · `links.calculator` / `links.contact`
+**Talking points:** public share link vs Bearer CRM · JSON Schema validation · **`node:sqlite` default** (Node 22+, zero native deps / Alpine-friendly) · Postgres via **`DATABASE_URL`** (same HTTP API; `/health.storageDriver`) · Bearer `GET /api/v1/backup` (SQLite-only; 501 on Postgres) · `links.calculator` / `links.contact`
 
 ---
 
