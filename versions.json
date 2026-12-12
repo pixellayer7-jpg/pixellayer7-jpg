@@ -29,19 +29,19 @@
       "nameZh": "报价计算器",
       "github": "pixellayer7-jpg/project-estimator",
       "packagePath": "../project-estimator/package.json",
-      "version": "2.7.27",
+      "version": "2.8.0",
       "live": "https://pixellayer7-jpg.github.io/project-estimator/",
       "changelog": "https://pixellayer7-jpg.github.io/project-estimator/?section=changelog",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "CI fix: crmLiveCopy helpers keep function coverage at 100%",
-      "highlightZh": "修 CI：crmLiveCopy 抽出单测，函数覆盖率稳定 100%",
+      "highlightEn": "One-click PDF-ready proposal + invoice evidence downloads",
+      "highlightZh": "一键下载 PDF 就绪提案/发票证据包",
       "liveGithub": {
-        "remoteVersion": "2.7.27",
-        "ciConclusion": "failure",
+        "remoteVersion": "2.8.0",
+        "ciConclusion": "success",
         "ciStatus": "completed",
-        "ciAt": "2026-12-09T19:41:25Z",
-        "ciUrl": "https://github.com/pixellayer7-jpg/project-estimator/actions/runs/48388861411",
-        "ciSha": "9d3df6e",
+        "ciAt": "2026-12-12T04:28:10Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/project-estimator/actions/runs/48930879849",
+        "ciSha": "3e3553c",
         "ciEvent": "push"
       }
     },
@@ -90,5 +90,5 @@
       }
     }
   ],
-  "liveFetchedAt": "2026-12-12 04:28:11"
+  "liveFetchedAt": "2026-12-12 05:06:11"
 }
