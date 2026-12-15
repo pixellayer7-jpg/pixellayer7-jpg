@@ -4,7 +4,7 @@
 > 招聘 / 面试一页看清：四个公开仓库的版本、CI 与更新说明。
 
 **Source of truth:** [`versions.json`](./versions.json) · refresh: `node scripts/sync-version-dashboard.mjs` · live pins: `--github`  
-**Last synced:** 2026-12-12
+**Last synced:** 2026-12-15
 
 ## Fleet status
 
@@ -12,7 +12,7 @@
 | ------- | ------- | -- | ----------- | --------- | ------ |
 | [Landing](https://github.com/pixellayer7-jpg/1) | **v2.1.27** | [![CI](https://github.com/pixellayer7-jpg/1/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/1/actions/workflows/ci.yml) | [open](https://pixellayer7-jpg.github.io/1/) | [notes](https://pixellayer7-jpg.github.io/1/?section=changelog) | Live stats figures covered; interview ?section=walkthrough |
 | [Calculator](https://github.com/pixellayer7-jpg/project-estimator) | **v2.8.0** | [![CI](https://github.com/pixellayer7-jpg/project-estimator/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/project-estimator/actions/workflows/ci.yml) | [open](https://pixellayer7-jpg.github.io/project-estimator/) | [notes](https://pixellayer7-jpg.github.io/project-estimator/?section=changelog) | One-click PDF-ready proposal + invoice evidence downloads |
-| [Quote API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.8.0** | [![CI](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml) | [open](https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/openapi.json) | [notes](https://github.com/pixellayer7-jpg/estimator-api/blob/main/CHANGELOG.md) | Stats series: day/week created-at buckets for charts |
+| [Quote API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.9.0** | [![CI](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml) | [open](https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/openapi.json) | [notes](https://github.com/pixellayer7-jpg/estimator-api/blob/main/CHANGELOG.md) | Optional CRM notify: Formspree webhook or Resend on lead/quote changes |
 | [Rongen Church](https://github.com/pixellayer7-jpg/rongen-church) | **v1.2.5** | [![CI](https://github.com/pixellayer7-jpg/rongen-church/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/rongen-church/actions/workflows/ci.yml) | [open](https://pixellayer7-jpg.github.io/rongen-church/) | [notes](https://github.com/pixellayer7-jpg/rongen-church) | Bilingual WP theme + Pages preview (zh/en), print, og:image |
 
 ## 舰队状态
@@ -21,7 +21,7 @@
 | ---- | ---- | -- | ----------- | -------- | -------- |
 | [营销主站](https://github.com/pixellayer7-jpg/1) | **v2.1.27** | [![CI](https://github.com/pixellayer7-jpg/1/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/1/actions/workflows/ci.yml) | [打开](https://pixellayer7-jpg.github.io/1/) | [说明](https://pixellayer7-jpg.github.io/1/?section=changelog) | 数据一览补齐测试；面试 ?section=walkthrough |
 | [报价计算器](https://github.com/pixellayer7-jpg/project-estimator) | **v2.8.0** | [![CI](https://github.com/pixellayer7-jpg/project-estimator/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/project-estimator/actions/workflows/ci.yml) | [打开](https://pixellayer7-jpg.github.io/project-estimator/) | [说明](https://pixellayer7-jpg.github.io/project-estimator/?section=changelog) | 一键下载 PDF 就绪提案/发票证据包 |
-| [报价 API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.8.0** | [![CI](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml) | [打开](https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/openapi.json) | [说明](https://github.com/pixellayer7-jpg/estimator-api/blob/main/CHANGELOG.md) | Stats series：按日/周创建量桶，供 CRM 图表 |
+| [报价 API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.9.0** | [![CI](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml) | [打开](https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/openapi.json) | [说明](https://github.com/pixellayer7-jpg/estimator-api/blob/main/CHANGELOG.md) | 可选 CRM 通知：线索/报价变更走 Formspree webhook 或 Resend |
 | [荣恩堂](https://github.com/pixellayer7-jpg/rongen-church) | **v1.2.5** | [![CI](https://github.com/pixellayer7-jpg/rongen-church/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/rongen-church/actions/workflows/ci.yml) | [打开](https://pixellayer7-jpg.github.io/rongen-church/) | [说明](https://github.com/pixellayer7-jpg/rongen-church) | 双语 WP 主题 + Pages 预览（中/英）、打印、og:image |
 
 ## Live GitHub snapshot
@@ -31,11 +31,11 @@ Pinned versions vs what GitHub reports for each default-branch `package.json`, p
 | Product | Pinned | GitHub `package.json` | Latest CI on `main` |
 | ------- | ------ | --------------------- | ------------------- |
 | [Landing](https://github.com/pixellayer7-jpg/1) | **v2.1.27** | v2.1.27 ✓ | [**pass**](https://github.com/pixellayer7-jpg/1/actions/runs/40256756159) 2026-10-26 `70ac3db` |
-| [Calculator](https://github.com/pixellayer7-jpg/project-estimator) | **v2.8.0** | v2.8.0 ✓ | [**pass**](https://github.com/pixellayer7-jpg/project-estimator/actions/runs/48930879849) 2026-12-12 `3e3553c` |
-| [Quote API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.8.0** | v2.8.0 ✓ | [**pass**](https://github.com/pixellayer7-jpg/estimator-api/actions/runs/48388859974) 2026-12-09 `7dbbd69` |
+| [Calculator](https://github.com/pixellayer7-jpg/project-estimator) | **v2.8.0** | v2.8.0 ✓ | [**fail**](https://github.com/pixellayer7-jpg/project-estimator/actions/runs/48934360541) 2026-12-12 `52c733e` |
+| [Quote API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.9.0** | v2.9.0 ✓ | [**pass**](https://github.com/pixellayer7-jpg/estimator-api/actions/runs/48388859974) 2026-12-09 `7dbbd69` |
 | [Rongen Church](https://github.com/pixellayer7-jpg/rongen-church) | **v1.2.5** | v1.2.5 ✓ | [**pass**](https://github.com/pixellayer7-jpg/rongen-church/actions/runs/38256095922) 2026-10-12 `a6a9980` |
 
-_Snapshot fetched:_ 2026-12-12 05:06:11 UTC (public GitHub API; optional `GITHUB_TOKEN`). Refresh: `node scripts/sync-version-dashboard.mjs --github`.
+_Snapshot fetched:_ 2026-12-15 01:04:41 UTC (public GitHub API; optional `GITHUB_TOKEN`). Refresh: `node scripts/sync-version-dashboard.mjs --github`.
 
 ## 实时 GitHub 快照
 
@@ -44,11 +44,11 @@ _Snapshot fetched:_ 2026-12-12 05:06:11 UTC (public GitHub API; optional `GITHUB
 | 产品 | 钉选版本 | GitHub `package.json` | `main` 最近 CI |
 | ---- | -------- | --------------------- | -------------- |
 | [营销主站](https://github.com/pixellayer7-jpg/1) | **v2.1.27** | v2.1.27 ✓ | [**pass**](https://github.com/pixellayer7-jpg/1/actions/runs/40256756159) 2026-10-26 `70ac3db` |
-| [报价计算器](https://github.com/pixellayer7-jpg/project-estimator) | **v2.8.0** | v2.8.0 ✓ | [**pass**](https://github.com/pixellayer7-jpg/project-estimator/actions/runs/48930879849) 2026-12-12 `3e3553c` |
-| [报价 API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.8.0** | v2.8.0 ✓ | [**pass**](https://github.com/pixellayer7-jpg/estimator-api/actions/runs/48388859974) 2026-12-09 `7dbbd69` |
+| [报价计算器](https://github.com/pixellayer7-jpg/project-estimator) | **v2.8.0** | v2.8.0 ✓ | [**fail**](https://github.com/pixellayer7-jpg/project-estimator/actions/runs/48934360541) 2026-12-12 `52c733e` |
+| [报价 API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.9.0** | v2.9.0 ✓ | [**pass**](https://github.com/pixellayer7-jpg/estimator-api/actions/runs/48388859974) 2026-12-09 `7dbbd69` |
 | [荣恩堂](https://github.com/pixellayer7-jpg/rongen-church) | **v1.2.5** | v1.2.5 ✓ | [**pass**](https://github.com/pixellayer7-jpg/rongen-church/actions/runs/38256095922) 2026-10-12 `a6a9980` |
 
-_快照时间：_ 2026-12-12 05:06:11 UTC（公开 GitHub API；可选 `GITHUB_TOKEN`）。刷新：`node scripts/sync-version-dashboard.mjs --github`。
+_快照时间：_ 2026-12-15 01:04:41 UTC（公开 GitHub API；可选 `GITHUB_TOKEN`）。刷新：`node scripts/sync-version-dashboard.mjs --github`。
 
 ## How this stays current
 
