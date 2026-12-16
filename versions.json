@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "repos": [
     {
       "id": "landing",
@@ -7,12 +7,12 @@
       "nameZh": "营销主站",
       "github": "pixellayer7-jpg/1",
       "packagePath": "../client-landing/package.json",
-      "version": "2.1.27",
+      "version": "2.2.0",
       "live": "https://pixellayer7-jpg.github.io/1/",
       "changelog": "https://pixellayer7-jpg.github.io/1/?section=changelog",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "Live stats figures covered; interview ?section=walkthrough",
-      "highlightZh": "数据一览补齐测试；面试 ?section=walkthrough",
+      "highlightEn": "Deep-linkable `?case=<id>` study pages + Oct–Dec 2026 milestones narrative",
+      "highlightZh": "可深链 `?case=<id>` 案例详情页 + 2026 年 10–12 月里程碑叙事",
       "liveGithub": {
         "remoteVersion": "2.1.27",
         "ciConclusion": "success",
