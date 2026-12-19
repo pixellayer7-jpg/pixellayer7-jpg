@@ -74,7 +74,7 @@ Settings → Pages → **Source: GitHub Actions**
 | Secret / env                               | 仓库                             |
 | ------------------------------------------ | -------------------------------- |
 | `VITE_FORMSPREE_FORM_ID`                   | `1`, `project-estimator`         |
-| `VITE_QUOTE_API_URL` / `VITE_LEAD_API_URL` | `project-estimator`, `1`         |
+| `VITE_QUOTE_API_URL` / `VITE_LEAD_API_URL` | `project-estimator`, `1`（Actions 变量或密钥；API 上线后再填） |
 | `LIST_QUOTES_TOKEN`                        | `estimator-api`（Render/Docker） |
 
 > 默认演示路径为零配置（mailto + 本机 CRM），可不配置以上项。

@@ -7,19 +7,19 @@
       "nameZh": "营销主站",
       "github": "pixellayer7-jpg/1",
       "packagePath": "../client-landing/package.json",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "live": "https://pixellayer7-jpg.github.io/1/",
       "changelog": "https://pixellayer7-jpg.github.io/1/?section=changelog",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "Deep-linkable `?case=<id>` study pages + Oct–Dec 2026 milestones narrative",
-      "highlightZh": "可深链 `?case=<id>` 案例详情页 + 2026 年 10–12 月里程碑叙事",
+      "highlightEn": "Pages builds can POST leads once VITE_LEAD_API_URL is set; zero-config path until then",
+      "highlightZh": "设置 VITE_LEAD_API_URL 后 Pages 可提交线索；此前保持零配置路径",
       "liveGithub": {
-        "remoteVersion": "2.1.27",
+        "remoteVersion": "2.3.0",
         "ciConclusion": "success",
         "ciStatus": "completed",
-        "ciAt": "2026-10-26T01:58:01Z",
-        "ciUrl": "https://github.com/pixellayer7-jpg/1/actions/runs/40256756159",
-        "ciSha": "70ac3db",
+        "ciAt": "2026-12-19T20:14:13Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/1/actions/runs/50534503114",
+        "ciSha": "0833034",
         "ciEvent": "push"
       }
     },
@@ -29,19 +29,19 @@
       "nameZh": "报价计算器",
       "github": "pixellayer7-jpg/project-estimator",
       "packagePath": "../project-estimator/package.json",
-      "version": "2.10.0",
+      "version": "2.11.0",
       "live": "https://pixellayer7-jpg.github.io/project-estimator/",
       "changelog": "https://pixellayer7-jpg.github.io/project-estimator/?section=changelog",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "CRM filters by project type and inclusive UTC from/to dates (demo + live API)",
-      "highlightZh": "CRM 按项目类型与含首尾的 UTC 起止日期筛选（演示 + 线上 API）",
+      "highlightEn": "CRM stays demo-first when the API URL is wired without a saved token",
+      "highlightZh": "已接入 API 地址但未保存令牌时，CRM 仍先走演示数据",
       "liveGithub": {
-        "remoteVersion": "2.8.0",
-        "ciConclusion": "failure",
+        "remoteVersion": "2.11.0",
+        "ciConclusion": "success",
         "ciStatus": "completed",
-        "ciAt": "2026-12-12T05:06:09Z",
-        "ciUrl": "https://github.com/pixellayer7-jpg/project-estimator/actions/runs/48934360541",
-        "ciSha": "52c733e",
+        "ciAt": "2026-12-19T20:14:13Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/project-estimator/actions/runs/50534503818",
+        "ciSha": "e31cd50",
         "ciEvent": "push"
       }
     },
@@ -51,19 +51,19 @@
       "nameZh": "报价 API",
       "github": "pixellayer7-jpg/estimator-api",
       "packagePath": "../estimator-api/package.json",
-      "version": "2.10.0",
+      "version": "2.11.0",
       "live": "https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/openapi.json",
       "changelog": "https://github.com/pixellayer7-jpg/estimator-api/blob/main/CHANGELOG.md",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "List/export accept projectType and inclusive UTC from/to on createdAt",
-      "highlightZh": "列表/导出支持 projectType 与 createdAt 的含首尾 UTC from/to",
+      "highlightEn": "Production requires tokens; CORS defaults to the GitHub Pages origin",
+      "highlightZh": "生产环境必须配置令牌；CORS 默认限制为 GitHub Pages 源",
       "liveGithub": {
-        "remoteVersion": "2.9.0",
+        "remoteVersion": "2.11.0",
         "ciConclusion": "success",
         "ciStatus": "completed",
-        "ciAt": "2026-12-15T01:04:40Z",
-        "ciUrl": "https://github.com/pixellayer7-jpg/estimator-api/actions/runs/49434977642",
-        "ciSha": "9b1f32a",
+        "ciAt": "2026-12-19T20:14:09Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/estimator-api/actions/runs/50534497319",
+        "ciSha": "c0b3d47",
         "ciEvent": "push"
       }
     },
@@ -90,5 +90,5 @@
       }
     }
   ],
-  "liveFetchedAt": "2026-12-15 11:50:43"
+  "liveFetchedAt": "2026-12-19 20:15:33"
 }
