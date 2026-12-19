@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "repos": [
     {
       "id": "landing",
@@ -29,12 +29,12 @@
       "nameZh": "报价计算器",
       "github": "pixellayer7-jpg/project-estimator",
       "packagePath": "../project-estimator/package.json",
-      "version": "2.9.0",
+      "version": "2.10.0",
       "live": "https://pixellayer7-jpg.github.io/project-estimator/",
       "changelog": "https://pixellayer7-jpg.github.io/project-estimator/?section=changelog",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "Client portal hydrates live quotes from estimator-api when ref UUID + API URL set",
-      "highlightZh": "配置 API 后客户门户按 ref UUID 从 estimator-api 回填线上报价",
+      "highlightEn": "CRM filters by project type and inclusive UTC from/to dates (demo + live API)",
+      "highlightZh": "CRM 按项目类型与含首尾的 UTC 起止日期筛选（演示 + 线上 API）",
       "liveGithub": {
         "remoteVersion": "2.8.0",
         "ciConclusion": "failure",
@@ -51,12 +51,12 @@
       "nameZh": "报价 API",
       "github": "pixellayer7-jpg/estimator-api",
       "packagePath": "../estimator-api/package.json",
-      "version": "2.9.0",
+      "version": "2.10.0",
       "live": "https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/openapi.json",
       "changelog": "https://github.com/pixellayer7-jpg/estimator-api/blob/main/CHANGELOG.md",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "Optional CRM notify: Formspree webhook or Resend on lead/quote changes",
-      "highlightZh": "可选 CRM 通知：线索/报价变更走 Formspree webhook 或 Resend",
+      "highlightEn": "List/export accept projectType and inclusive UTC from/to on createdAt",
+      "highlightZh": "列表/导出支持 projectType 与 createdAt 的含首尾 UTC from/to",
       "liveGithub": {
         "remoteVersion": "2.9.0",
         "ciConclusion": "success",
