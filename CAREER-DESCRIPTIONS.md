@@ -98,8 +98,8 @@ pixellayer7@gmail.com
 | Project | One-liner |
 | --- | --- |
 | Landing (`1`) | Bilingual marketing site + `?section=` walkthrough; React 19 / Vite 8, ESLint 10, Vitest (~100% lines) + Playwright e2e with axe |
-| Calculator (`project-estimator`) | Quote → proposal → portal → CRM (status filter + pagination); ESLint 10, Playwright + axe in CI |
-| API (`estimator-api`) | Fastify quotes/leads with CSV/JSON export, notes, audit log, `q` search, multi-token roles, **`node:sqlite` default** / Postgres via `DATABASE_URL`, optional CRM notify (Formspree/Resend), Bearer backup, Playwright API e2e |
+| Calculator (`project-estimator`) | Quote → proposal → portal → CRM (status / projectType / date-range filters + pagination); ESLint 10, Playwright + axe in CI |
+| API (`estimator-api`) | Fastify quotes/leads with CSV/JSON export, notes, audit log, `q` / `projectType` / date-range filters, multi-token roles, **`node:sqlite` default** / Postgres via `DATABASE_URL`, optional CRM notify (Formspree/Resend), Bearer backup, Playwright API e2e |
 | Rongen (`rongen-church`) | Liturgical WP theme + zh/EN Pages preview, print CSS, og:image; Node 22 CI |
 
 ---
