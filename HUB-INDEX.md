@@ -11,8 +11,8 @@ One-page dashboard: **[VERSION-DASHBOARD.md](./VERSION-DASHBOARD.md)** (`version
 
 | Product | Version | CI | Live / docs | Changelog | Latest |
 | ------- | ------- | -- | ----------- | --------- | ------ |
-| [Landing](https://github.com/pixellayer7-jpg/1) | **v2.3.0** | [![CI](https://github.com/pixellayer7-jpg/1/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/1/actions/workflows/ci.yml) | [open](https://pixellayer7-jpg.github.io/1/) | [notes](https://pixellayer7-jpg.github.io/1/?section=changelog) | Pages builds can POST leads once VITE_LEAD_API_URL is set; zero-config path until then |
-| [Calculator](https://github.com/pixellayer7-jpg/project-estimator) | **v2.11.0** | [![CI](https://github.com/pixellayer7-jpg/project-estimator/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/project-estimator/actions/workflows/ci.yml) | [open](https://pixellayer7-jpg.github.io/project-estimator/) | [notes](https://pixellayer7-jpg.github.io/project-estimator/?section=changelog) | CRM stays demo-first when the API URL is wired without a saved token |
+| [Landing](https://github.com/pixellayer7-jpg/1) | **v2.3.2** | [![CI](https://github.com/pixellayer7-jpg/1/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/1/actions/workflows/ci.yml) | [open](https://pixellayer7-jpg.github.io/1/) | [notes](https://pixellayer7-jpg.github.io/1/?section=changelog) | Pins calculator v2.12.1 proposal hydrate; Pages quote-API URLs stay unset until a live host exists |
+| [Calculator](https://github.com/pixellayer7-jpg/project-estimator) | **v2.12.1** | [![CI](https://github.com/pixellayer7-jpg/project-estimator/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/project-estimator/actions/workflows/ci.yml) | [open](https://pixellayer7-jpg.github.io/project-estimator/) | [notes](https://pixellayer7-jpg.github.io/project-estimator/?section=changelog) | With VITE_QUOTE_API_URL, ?proposal=sow&ref=<uuid> hydrates from estimator-api; share links can carry only the API id |
 | [Quote API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.11.0** | [![CI](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml) | [open](https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/openapi.json) | [notes](https://github.com/pixellayer7-jpg/estimator-api/blob/main/CHANGELOG.md) | Production requires tokens; CORS defaults to the GitHub Pages origin |
 | [Rongen Church](https://github.com/pixellayer7-jpg/rongen-church) | **v1.2.5** | [![CI](https://github.com/pixellayer7-jpg/rongen-church/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/rongen-church/actions/workflows/ci.yml) | [open](https://pixellayer7-jpg.github.io/rongen-church/) | [notes](https://github.com/pixellayer7-jpg/rongen-church) | Bilingual WP theme + Pages preview (zh/en), print, og:image |
 <!-- FLEET:END -->
@@ -21,10 +21,10 @@ One-page dashboard: **[VERSION-DASHBOARD.md](./VERSION-DASHBOARD.md)** (`version
 
 | Product                  | URL                                                                                 | Version |
 | ------------------------ | ----------------------------------------------------------------------------------- | ------- |
-| **Marketing landing**    | [github.io/1](https://pixellayer7-jpg.github.io/1/)                                 | v2.3.0 |
-| **Quote calculator**     | [github.io/project-estimator](https://pixellayer7-jpg.github.io/project-estimator/) | v2.11.0 |
-| **Shareable proposal**   | [?proposal=sow](https://pixellayer7-jpg.github.io/project-estimator/?proposal=sow)  | v2.11.0 |
-| **Client status portal** | [?portal=quote](https://pixellayer7-jpg.github.io/project-estimator/?portal=quote)  | v2.11.0 |
+| **Marketing landing**    | [github.io/1](https://pixellayer7-jpg.github.io/1/)                                 | v2.3.2 |
+| **Quote calculator**     | [github.io/project-estimator](https://pixellayer7-jpg.github.io/project-estimator/) | v2.12.1 |
+| **Shareable proposal**   | [?proposal=sow](https://pixellayer7-jpg.github.io/project-estimator/?proposal=sow)  | v2.12.1 |
+| **Client status portal** | [?portal=quote](https://pixellayer7-jpg.github.io/project-estimator/?portal=quote)  | v2.12.1 |
 | **Quote API**            | Docker / Render · [static OpenAPI](https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/openapi.json) | v2.11.0  |
 | **Parish WordPress**     | [Live zh](https://pixellayer7-jpg.github.io/rongen-church/) · [EN](https://pixellayer7-jpg.github.io/rongen-church/en/) · [source](https://github.com/pixellayer7-jpg/rongen-church) | v1.2.5  |
 
@@ -57,8 +57,8 @@ Setup checklist (Bio, Pages, Formspree): [GITHUB_PROFILE_SETUP.md](./GITHUB_PROF
 **PixelLayer L.L.C** 对外工程索引。
 
 - **版本 / CI 仪表：** [VERSION-DASHBOARD.md](./VERSION-DASHBOARD.md)
-- **官网：** [主站演示 v2.3.0](https://pixellayer7-jpg.github.io/1/) · [5 分钟走查](https://pixellayer7-jpg.github.io/1/?section=walkthrough)
-- **报价工具：** [计算器 v2.11.0](https://pixellayer7-jpg.github.io/project-estimator/) · [更新日志](https://pixellayer7-jpg.github.io/project-estimator/?section=changelog)
+- **官网：** [主站演示 v2.3.2](https://pixellayer7-jpg.github.io/1/) · [5 分钟走查](https://pixellayer7-jpg.github.io/1/?section=walkthrough)
+- **报价工具：** [计算器 v2.12.1](https://pixellayer7-jpg.github.io/project-estimator/) · [更新日志](https://pixellayer7-jpg.github.io/project-estimator/?section=changelog)
 - **CRM 管理（演示可用）：** [?admin=1](https://pixellayer7-jpg.github.io/project-estimator/?admin=1)
 - **可分享提案：** [?proposal=sow](https://pixellayer7-jpg.github.io/project-estimator/?proposal=sow)
 - **客户状态页（报价灌水）：** [?portal=quote](https://pixellayer7-jpg.github.io/project-estimator/?portal=quote)
