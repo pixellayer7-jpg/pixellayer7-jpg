@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "repos": [
     {
       "id": "landing",
@@ -7,19 +7,19 @@
       "nameZh": "营销主站",
       "github": "pixellayer7-jpg/1",
       "packagePath": "../client-landing/package.json",
-      "version": "2.3.2",
+      "version": "2.3.3",
       "live": "https://pixellayer7-jpg.github.io/1/",
       "changelog": "https://pixellayer7-jpg.github.io/1/?section=changelog",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "Pins calculator v2.12.1 proposal hydrate; Pages quote-API URLs stay unset until a live host exists",
-      "highlightZh": "钉选计算器 v2.12.1 提案回填；线上报价 API 地址在主机就绪前保持未设置",
+      "highlightEn": "Pins calculator v2.12.2 portal status; Pages quote-API URLs stay unset until a live host exists",
+      "highlightZh": "钉选计算器 v2.12.2 门户状态；线上报价 API 地址在主机就绪前保持未设置",
       "liveGithub": {
-        "remoteVersion": "2.3.2",
+        "remoteVersion": "2.3.3",
         "ciConclusion": "success",
         "ciStatus": "completed",
-        "ciAt": "2026-12-20T01:20:38Z",
-        "ciUrl": "https://github.com/pixellayer7-jpg/1/actions/runs/50564358768",
-        "ciSha": "03b3c5a",
+        "ciAt": "2026-12-21T00:01:09Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/1/actions/runs/50698063712",
+        "ciSha": "7a6c72d",
         "ciEvent": "push"
       }
     },
@@ -29,19 +29,19 @@
       "nameZh": "报价计算器",
       "github": "pixellayer7-jpg/project-estimator",
       "packagePath": "../project-estimator/package.json",
-      "version": "2.12.1",
+      "version": "2.12.2",
       "live": "https://pixellayer7-jpg.github.io/project-estimator/",
       "changelog": "https://pixellayer7-jpg.github.io/project-estimator/?section=changelog",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "With VITE_QUOTE_API_URL, ?proposal=sow&ref=<uuid> hydrates from estimator-api; share links can carry only the API id",
-      "highlightZh": "配置 VITE_QUOTE_API_URL 后，?proposal=sow&ref=<uuid> 从 estimator-api 回填；分享链接可以只带 API 编号",
+      "highlightEn": "With VITE_QUOTE_API_URL, live portal milestones follow quote status sent / accepted / declined",
+      "highlightZh": "配置 VITE_QUOTE_API_URL 后，线上门户里程碑跟随报价状态：已发送 / 已接受 / 已拒绝",
       "liveGithub": {
-        "remoteVersion": "2.12.1",
+        "remoteVersion": "2.12.2",
         "ciConclusion": "success",
         "ciStatus": "completed",
-        "ciAt": "2026-12-20T01:20:38Z",
-        "ciUrl": "https://github.com/pixellayer7-jpg/project-estimator/actions/runs/50564358586",
-        "ciSha": "4eadb72",
+        "ciAt": "2026-12-21T00:01:09Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/project-estimator/actions/runs/50698063690",
+        "ciSha": "1ae7845",
         "ciEvent": "push"
       }
     },
@@ -90,5 +90,5 @@
       }
     }
   ],
-  "liveFetchedAt": "2026-12-20 01:21:43"
+  "liveFetchedAt": "2026-12-21 00:02:44"
 }

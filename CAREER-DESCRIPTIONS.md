@@ -2,7 +2,7 @@
 
 Copy-ready text for LinkedIn, résumés, GitHub Bio, and applications when you are both **founder** and **IC**.
 
-**Versions (update when shipping):** Landing **v2.3.2** · Calculator **v2.12.1** · API **v2.11.0** · Rongen **v1.2.5**
+**Versions (update when shipping):** Landing **v2.3.3** · Calculator **v2.12.2** · API **v2.11.0** · Rongen **v1.2.5**
 **Fleet dashboard:** [VERSION-DASHBOARD.md](./VERSION-DASHBOARD.md) (CI badges + changelogs; sync via `versions.json`; optional `--github` live CI pins)
 
 **Live demos (start here):**
