@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "repos": [
     {
       "id": "landing",
@@ -7,19 +7,19 @@
       "nameZh": "营销主站",
       "github": "pixellayer7-jpg/1",
       "packagePath": "../client-landing/package.json",
-      "version": "2.3.3",
+      "version": "2.3.4",
       "live": "https://pixellayer7-jpg.github.io/1/",
       "changelog": "https://pixellayer7-jpg.github.io/1/?section=changelog",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "Pins calculator v2.12.2 portal status; Pages quote-API URLs stay unset until a live host exists",
-      "highlightZh": "钉选计算器 v2.12.2 门户状态；线上报价 API 地址在主机就绪前保持未设置",
+      "highlightEn": "Pins calculator v2.13.0 CRM quote drawer; Pages quote-API URLs stay unset until a live host exists",
+      "highlightZh": "钉选计算器 v2.13.0 CRM 报价抽屉；线上报价 API 地址在主机就绪前保持未设置",
       "liveGithub": {
-        "remoteVersion": "2.3.3",
+        "remoteVersion": "2.3.4",
         "ciConclusion": "success",
         "ciStatus": "completed",
-        "ciAt": "2026-12-21T00:01:09Z",
-        "ciUrl": "https://github.com/pixellayer7-jpg/1/actions/runs/50698063712",
-        "ciSha": "7a6c72d",
+        "ciAt": "2026-12-24T02:27:49Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/1/actions/runs/51491634598",
+        "ciSha": "05d123d",
         "ciEvent": "push"
       }
     },
@@ -29,19 +29,19 @@
       "nameZh": "报价计算器",
       "github": "pixellayer7-jpg/project-estimator",
       "packagePath": "../project-estimator/package.json",
-      "version": "2.12.2",
+      "version": "2.13.0",
       "live": "https://pixellayer7-jpg.github.io/project-estimator/",
       "changelog": "https://pixellayer7-jpg.github.io/project-estimator/?section=changelog",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "With VITE_QUOTE_API_URL, live portal milestones follow quote status sent / accepted / declined",
-      "highlightZh": "配置 VITE_QUOTE_API_URL 后，线上门户里程碑跟随报价状态：已发送 / 已接受 / 已拒绝",
+      "highlightEn": "CRM Quotes Details drawer shows notes, linked leads, and that quote's audit events",
+      "highlightZh": "CRM 报价详情抽屉展示备注、关联线索与该报价的审计事件",
       "liveGithub": {
-        "remoteVersion": "2.12.2",
+        "remoteVersion": "2.13.0",
         "ciConclusion": "success",
         "ciStatus": "completed",
-        "ciAt": "2026-12-21T00:01:09Z",
-        "ciUrl": "https://github.com/pixellayer7-jpg/project-estimator/actions/runs/50698063690",
-        "ciSha": "1ae7845",
+        "ciAt": "2026-12-24T02:27:50Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/project-estimator/actions/runs/51491635125",
+        "ciSha": "81067c1",
         "ciEvent": "push"
       }
     },
@@ -51,19 +51,19 @@
       "nameZh": "报价 API",
       "github": "pixellayer7-jpg/estimator-api",
       "packagePath": "../estimator-api/package.json",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "live": "https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/openapi.json",
       "changelog": "https://github.com/pixellayer7-jpg/estimator-api/blob/main/CHANGELOG.md",
       "ciWorkflow": "ci.yml",
-      "highlightEn": "Production requires tokens; CORS defaults to the GitHub Pages origin",
-      "highlightZh": "生产环境必须配置令牌；CORS 默认限制为 GitHub Pages 源",
+      "highlightEn": "GET /api/v1/audit accepts optional resourceId; production still requires tokens",
+      "highlightZh": "GET /api/v1/audit 支持可选 resourceId；生产环境仍必须配置令牌",
       "liveGithub": {
-        "remoteVersion": "2.11.0",
+        "remoteVersion": "2.12.0",
         "ciConclusion": "success",
         "ciStatus": "completed",
-        "ciAt": "2026-12-19T20:14:09Z",
-        "ciUrl": "https://github.com/pixellayer7-jpg/estimator-api/actions/runs/50534497319",
-        "ciSha": "c0b3d47",
+        "ciAt": "2026-12-24T02:27:49Z",
+        "ciUrl": "https://github.com/pixellayer7-jpg/estimator-api/actions/runs/51491634645",
+        "ciSha": "62a9763",
         "ciEvent": "push"
       }
     },
@@ -90,5 +90,5 @@
       }
     }
   ],
-  "liveFetchedAt": "2026-12-21 22:23:21"
+  "liveFetchedAt": "2026-12-24 02:29:19"
 }

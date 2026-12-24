@@ -4,24 +4,24 @@
 > 招聘 / 面试一页看清：四个公开仓库的版本、CI 与更新说明。
 
 **Source of truth:** [`versions.json`](./versions.json) · refresh: `node scripts/sync-version-dashboard.mjs` · live pins: `--github`  
-**Last synced:** 2026-12-21
+**Last synced:** 2026-12-24
 
 ## Fleet status
 
 | Product | Version | CI | Live / docs | Changelog | Latest |
 | ------- | ------- | -- | ----------- | --------- | ------ |
-| [Landing](https://github.com/pixellayer7-jpg/1) | **v2.3.3** | [![CI](https://github.com/pixellayer7-jpg/1/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/1/actions/workflows/ci.yml) | [open](https://pixellayer7-jpg.github.io/1/) | [notes](https://pixellayer7-jpg.github.io/1/?section=changelog) | Pins calculator v2.12.2 portal status; Pages quote-API URLs stay unset until a live host exists |
-| [Calculator](https://github.com/pixellayer7-jpg/project-estimator) | **v2.12.2** | [![CI](https://github.com/pixellayer7-jpg/project-estimator/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/project-estimator/actions/workflows/ci.yml) | [open](https://pixellayer7-jpg.github.io/project-estimator/) | [notes](https://pixellayer7-jpg.github.io/project-estimator/?section=changelog) | With VITE_QUOTE_API_URL, live portal milestones follow quote status sent / accepted / declined |
-| [Quote API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.11.0** | [![CI](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml) | [open](https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/openapi.json) | [notes](https://github.com/pixellayer7-jpg/estimator-api/blob/main/CHANGELOG.md) | Production requires tokens; CORS defaults to the GitHub Pages origin |
+| [Landing](https://github.com/pixellayer7-jpg/1) | **v2.3.4** | [![CI](https://github.com/pixellayer7-jpg/1/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/1/actions/workflows/ci.yml) | [open](https://pixellayer7-jpg.github.io/1/) | [notes](https://pixellayer7-jpg.github.io/1/?section=changelog) | Pins calculator v2.13.0 CRM quote drawer; Pages quote-API URLs stay unset until a live host exists |
+| [Calculator](https://github.com/pixellayer7-jpg/project-estimator) | **v2.13.0** | [![CI](https://github.com/pixellayer7-jpg/project-estimator/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/project-estimator/actions/workflows/ci.yml) | [open](https://pixellayer7-jpg.github.io/project-estimator/) | [notes](https://pixellayer7-jpg.github.io/project-estimator/?section=changelog) | CRM Quotes Details drawer shows notes, linked leads, and that quote's audit events |
+| [Quote API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.12.0** | [![CI](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml) | [open](https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/openapi.json) | [notes](https://github.com/pixellayer7-jpg/estimator-api/blob/main/CHANGELOG.md) | GET /api/v1/audit accepts optional resourceId; production still requires tokens |
 | [Rongen Church](https://github.com/pixellayer7-jpg/rongen-church) | **v1.2.5** | [![CI](https://github.com/pixellayer7-jpg/rongen-church/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/rongen-church/actions/workflows/ci.yml) | [open](https://pixellayer7-jpg.github.io/rongen-church/) | [notes](https://github.com/pixellayer7-jpg/rongen-church) | Bilingual WP theme + Pages preview (zh/en), print, og:image |
 
 ## 舰队状态
 
 | 产品 | 版本 | CI | 线上 / 文档 | 更新说明 | 最近要点 |
 | ---- | ---- | -- | ----------- | -------- | -------- |
-| [营销主站](https://github.com/pixellayer7-jpg/1) | **v2.3.3** | [![CI](https://github.com/pixellayer7-jpg/1/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/1/actions/workflows/ci.yml) | [打开](https://pixellayer7-jpg.github.io/1/) | [说明](https://pixellayer7-jpg.github.io/1/?section=changelog) | 钉选计算器 v2.12.2 门户状态；线上报价 API 地址在主机就绪前保持未设置 |
-| [报价计算器](https://github.com/pixellayer7-jpg/project-estimator) | **v2.12.2** | [![CI](https://github.com/pixellayer7-jpg/project-estimator/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/project-estimator/actions/workflows/ci.yml) | [打开](https://pixellayer7-jpg.github.io/project-estimator/) | [说明](https://pixellayer7-jpg.github.io/project-estimator/?section=changelog) | 配置 VITE_QUOTE_API_URL 后，线上门户里程碑跟随报价状态：已发送 / 已接受 / 已拒绝 |
-| [报价 API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.11.0** | [![CI](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml) | [打开](https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/openapi.json) | [说明](https://github.com/pixellayer7-jpg/estimator-api/blob/main/CHANGELOG.md) | 生产环境必须配置令牌；CORS 默认限制为 GitHub Pages 源 |
+| [营销主站](https://github.com/pixellayer7-jpg/1) | **v2.3.4** | [![CI](https://github.com/pixellayer7-jpg/1/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/1/actions/workflows/ci.yml) | [打开](https://pixellayer7-jpg.github.io/1/) | [说明](https://pixellayer7-jpg.github.io/1/?section=changelog) | 钉选计算器 v2.13.0 CRM 报价抽屉；线上报价 API 地址在主机就绪前保持未设置 |
+| [报价计算器](https://github.com/pixellayer7-jpg/project-estimator) | **v2.13.0** | [![CI](https://github.com/pixellayer7-jpg/project-estimator/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/project-estimator/actions/workflows/ci.yml) | [打开](https://pixellayer7-jpg.github.io/project-estimator/) | [说明](https://pixellayer7-jpg.github.io/project-estimator/?section=changelog) | CRM 报价详情抽屉展示备注、关联线索与该报价的审计事件 |
+| [报价 API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.12.0** | [![CI](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/estimator-api/actions/workflows/ci.yml) | [打开](https://github.com/pixellayer7-jpg/estimator-api/blob/main/docs/openapi.json) | [说明](https://github.com/pixellayer7-jpg/estimator-api/blob/main/CHANGELOG.md) | GET /api/v1/audit 支持可选 resourceId；生产环境仍必须配置令牌 |
 | [荣恩堂](https://github.com/pixellayer7-jpg/rongen-church) | **v1.2.5** | [![CI](https://github.com/pixellayer7-jpg/rongen-church/actions/workflows/ci.yml/badge.svg)](https://github.com/pixellayer7-jpg/rongen-church/actions/workflows/ci.yml) | [打开](https://pixellayer7-jpg.github.io/rongen-church/) | [说明](https://github.com/pixellayer7-jpg/rongen-church) | 双语 WP 主题 + Pages 预览（中/英）、打印、og:image |
 
 ## Live GitHub snapshot
@@ -30,12 +30,12 @@ Pinned versions vs what GitHub reports for each default-branch `package.json`, p
 
 | Product | Pinned | GitHub `package.json` | Latest CI on `main` |
 | ------- | ------ | --------------------- | ------------------- |
-| [Landing](https://github.com/pixellayer7-jpg/1) | **v2.3.3** | v2.3.3 ✓ | [**pass**](https://github.com/pixellayer7-jpg/1/actions/runs/50698063712) 2026-12-21 `7a6c72d` |
-| [Calculator](https://github.com/pixellayer7-jpg/project-estimator) | **v2.12.2** | v2.12.2 ✓ | [**pass**](https://github.com/pixellayer7-jpg/project-estimator/actions/runs/50698063690) 2026-12-21 `1ae7845` |
-| [Quote API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.11.0** | v2.11.0 ✓ | [**pass**](https://github.com/pixellayer7-jpg/estimator-api/actions/runs/50534497319) 2026-12-19 `c0b3d47` |
+| [Landing](https://github.com/pixellayer7-jpg/1) | **v2.3.4** | v2.3.4 ✓ | [**pass**](https://github.com/pixellayer7-jpg/1/actions/runs/51491634598) 2026-12-24 `05d123d` |
+| [Calculator](https://github.com/pixellayer7-jpg/project-estimator) | **v2.13.0** | v2.13.0 ✓ | [**pass**](https://github.com/pixellayer7-jpg/project-estimator/actions/runs/51491635125) 2026-12-24 `81067c1` |
+| [Quote API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.12.0** | v2.12.0 ✓ | [**pass**](https://github.com/pixellayer7-jpg/estimator-api/actions/runs/51491634645) 2026-12-24 `62a9763` |
 | [Rongen Church](https://github.com/pixellayer7-jpg/rongen-church) | **v1.2.5** | v1.2.5 ✓ | [**pass**](https://github.com/pixellayer7-jpg/rongen-church/actions/runs/38256095922) 2026-10-12 `a6a9980` |
 
-_Snapshot fetched:_ 2026-12-21 22:23:21 UTC (public GitHub API; optional `GITHUB_TOKEN`). Refresh: `node scripts/sync-version-dashboard.mjs --github`.
+_Snapshot fetched:_ 2026-12-24 02:29:19 UTC (public GitHub API; optional `GITHUB_TOKEN`). Refresh: `node scripts/sync-version-dashboard.mjs --github`.
 
 ## 实时 GitHub 快照
 
@@ -43,12 +43,12 @@ _Snapshot fetched:_ 2026-12-21 22:23:21 UTC (public GitHub API; optional `GITHUB
 
 | 产品 | 钉选版本 | GitHub `package.json` | `main` 最近 CI |
 | ---- | -------- | --------------------- | -------------- |
-| [营销主站](https://github.com/pixellayer7-jpg/1) | **v2.3.3** | v2.3.3 ✓ | [**pass**](https://github.com/pixellayer7-jpg/1/actions/runs/50698063712) 2026-12-21 `7a6c72d` |
-| [报价计算器](https://github.com/pixellayer7-jpg/project-estimator) | **v2.12.2** | v2.12.2 ✓ | [**pass**](https://github.com/pixellayer7-jpg/project-estimator/actions/runs/50698063690) 2026-12-21 `1ae7845` |
-| [报价 API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.11.0** | v2.11.0 ✓ | [**pass**](https://github.com/pixellayer7-jpg/estimator-api/actions/runs/50534497319) 2026-12-19 `c0b3d47` |
+| [营销主站](https://github.com/pixellayer7-jpg/1) | **v2.3.4** | v2.3.4 ✓ | [**pass**](https://github.com/pixellayer7-jpg/1/actions/runs/51491634598) 2026-12-24 `05d123d` |
+| [报价计算器](https://github.com/pixellayer7-jpg/project-estimator) | **v2.13.0** | v2.13.0 ✓ | [**pass**](https://github.com/pixellayer7-jpg/project-estimator/actions/runs/51491635125) 2026-12-24 `81067c1` |
+| [报价 API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.12.0** | v2.12.0 ✓ | [**pass**](https://github.com/pixellayer7-jpg/estimator-api/actions/runs/51491634645) 2026-12-24 `62a9763` |
 | [荣恩堂](https://github.com/pixellayer7-jpg/rongen-church) | **v1.2.5** | v1.2.5 ✓ | [**pass**](https://github.com/pixellayer7-jpg/rongen-church/actions/runs/38256095922) 2026-10-12 `a6a9980` |
 
-_快照时间：_ 2026-12-21 22:23:21 UTC（公开 GitHub API；可选 `GITHUB_TOKEN`）。刷新：`node scripts/sync-version-dashboard.mjs --github`。
+_快照时间：_ 2026-12-24 02:29:19 UTC（公开 GitHub API；可选 `GITHUB_TOKEN`）。刷新：`node scripts/sync-version-dashboard.mjs --github`。
 
 ## How this stays current
 

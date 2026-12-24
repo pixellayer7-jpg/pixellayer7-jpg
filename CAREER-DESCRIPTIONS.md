@@ -2,7 +2,7 @@
 
 Copy-ready text for LinkedIn, résumés, GitHub Bio, and applications when you are both **founder** and **IC**.
 
-**Versions (update when shipping):** Landing **v2.3.3** · Calculator **v2.12.2** · API **v2.11.0** · Rongen **v1.2.5**
+**Versions (update when shipping):** Landing **v2.3.4** · Calculator **v2.13.0** · API **v2.12.0** · Rongen **v1.2.5**
 **Fleet dashboard:** [VERSION-DASHBOARD.md](./VERSION-DASHBOARD.md) (CI badges + changelogs; sync via `versions.json`; optional `--github` live CI pins)
 
 **Live demos (start here):**
@@ -98,8 +98,8 @@ pixellayer7@gmail.com
 | Project | One-liner |
 | --- | --- |
 | Landing (`1`) | Bilingual marketing site + `?section=` walkthrough; React 19 / Vite 8, ESLint 10, Vitest (~100% lines) + Playwright e2e with axe |
-| Calculator (`project-estimator`) | Quote → proposal → portal → CRM (status / projectType / date-range filters + pagination); ESLint 10, Playwright + axe in CI |
-| API (`estimator-api`) | Fastify quotes/leads with CSV/JSON export, notes, audit log, `q` / `projectType` / date-range filters, multi-token roles, **`node:sqlite` default** / Postgres via `DATABASE_URL`, optional CRM notify (Formspree/Resend), Bearer backup, Playwright API e2e |
+| Calculator (`project-estimator`) | Quote → proposal → portal → CRM (filters, pagination, quote detail drawer with linked leads and audit); ESLint 10, Playwright + axe in CI |
+| API (`estimator-api`) | Fastify quotes/leads with CSV/JSON export, notes, audit log (`action` / `resourceId`), `q` / `projectType` / date-range filters, multi-token roles, **`node:sqlite` default** / Postgres via `DATABASE_URL`, optional CRM notify (Formspree/Resend), Bearer backup, Playwright API e2e |
 | Rongen (`rongen-church`) | Liturgical WP theme + zh/EN Pages preview, print CSS, og:image; Node 22 CI |
 
 ---
