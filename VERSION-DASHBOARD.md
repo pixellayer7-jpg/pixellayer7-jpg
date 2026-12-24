@@ -35,7 +35,7 @@ Pinned versions vs what GitHub reports for each default-branch `package.json`, p
 | [Quote API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.12.0** | v2.12.0 ✓ | [**pass**](https://github.com/pixellayer7-jpg/estimator-api/actions/runs/51491634645) 2026-12-24 `62a9763` |
 | [Rongen Church](https://github.com/pixellayer7-jpg/rongen-church) | **v1.2.5** | v1.2.5 ✓ | [**pass**](https://github.com/pixellayer7-jpg/rongen-church/actions/runs/38256095922) 2026-10-12 `a6a9980` |
 
-_Snapshot fetched:_ 2026-12-24 02:29:19 UTC (public GitHub API; optional `GITHUB_TOKEN`). Refresh: `node scripts/sync-version-dashboard.mjs --github`.
+_Snapshot fetched:_ 2026-12-24 02:30:12 UTC (public GitHub API; optional `GITHUB_TOKEN`). Refresh: `node scripts/sync-version-dashboard.mjs --github`.
 
 ## 实时 GitHub 快照
 
@@ -48,7 +48,7 @@ _Snapshot fetched:_ 2026-12-24 02:29:19 UTC (public GitHub API; optional `GITHUB
 | [报价 API](https://github.com/pixellayer7-jpg/estimator-api) | **v2.12.0** | v2.12.0 ✓ | [**pass**](https://github.com/pixellayer7-jpg/estimator-api/actions/runs/51491634645) 2026-12-24 `62a9763` |
 | [荣恩堂](https://github.com/pixellayer7-jpg/rongen-church) | **v1.2.5** | v1.2.5 ✓ | [**pass**](https://github.com/pixellayer7-jpg/rongen-church/actions/runs/38256095922) 2026-10-12 `a6a9980` |
 
-_快照时间：_ 2026-12-24 02:29:19 UTC（公开 GitHub API；可选 `GITHUB_TOKEN`）。刷新：`node scripts/sync-version-dashboard.mjs --github`。
+_快照时间：_ 2026-12-24 02:30:12 UTC（公开 GitHub API；可选 `GITHUB_TOKEN`）。刷新：`node scripts/sync-version-dashboard.mjs --github`。
 
 ## How this stays current
 
